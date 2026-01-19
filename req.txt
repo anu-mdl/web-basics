@@ -1,0 +1,4 @@
+PUT apple 12
+RETURN apple 3
+BUY cart 0
+;end
